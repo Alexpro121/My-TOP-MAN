@@ -1,0 +1,8 @@
+DATABASE_URL=postgresql://neondb_owner:npg_s9YABavcX4kT@ep-lingering-mode-afsm5uo3.c-2.us-west-2.aws.neon.tech/neondb?sslmode=require
+TELEGRAM_BOT_TOKEN=8247864451:AAGbOhkA5qB5FWp4vwrtYH7CQb_XvxBuHgs
+GEMINI_API_KEY=AIzaSyCEA9x72MVY_SZZ9WAy8yQRQOW8iPBEUfM
+PGDATABASE=neondb
+PGHOST=ep-lingering-mode-afsm5uo3.c-2.us-west-2.aws.neon.tech
+PGPORT=5432
+PGUSER=neondb_owner
+PGPASSWORD=npg_s9YABavcX4kT
